@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход - БАР БОЛЬШАЯ ШИШКА</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="login-page">
+        <div class="login-container">
+            <h1>ВХОД НА САЙТ</h1>
+            
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="showLogin()">ВХОД</button>
+                <button class="tab-btn" onclick="showRegister()">РЕГИСТРАЦИЯ</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <input type="text" id="loginUsername" placeholder="Имя пользователя" required>
+                <input type="password" id="loginPassword" placeholder="Пароль" required>
+                <button type="submit" class="btn">ВОЙТИ</button>
+            </form>
+
+            <form id="registerForm" class="auth-form" style="display: none;">
+                <input type="text" id="registerUsername" placeholder="Имя пользователя" required>
+                <input type="password" id="registerPassword" placeholder="Пароль" required>
+                <button type="submit" class="btn">ЗАРЕГИСТРИРОВАТЬСЯ</button>
+            </form>
+
+            <div id="message" class="message" style="display: none;"></div>
+            
+            <div style="margin-top: 30px; text-align: center;">
+                <button class="btn btn-outline" onclick="loginAsGuest()">ВОЙТИ КАК ГОСТЬ</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/mock-data.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>

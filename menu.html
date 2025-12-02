@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - БАР БОЛЬШАЯ ШИШКА</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>БАР БОЛЬШАЯ ШИШКА</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html">ГЛАВНАЯ</a>
+                <a href="menu.html" class="active">МЕНЮ</a>
+                <a href="about.html">О НАС</a>
+                <a href="contact.html">КОНТАКТЫ</a>
+                <a href="#" id="authLink">ВХОД</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>МЕНЮ</h1>
+        </div>
+    </section>
+
+    <section class="menu">
+        <div class="container">
+            <div class="menu-section">
+                <h2>КУХНЯ</h2>
+                
+                <div class="menu-category">
+                    <h3>ЗАКУСКИ</h3>
+                    <div class="menu-items" id="appetizers"></div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>САЛАТЫ</h3>
+                    <div class="menu-items" id="salads"></div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>ОСНОВНЫЕ БЛЮДА</h3>
+                    <div class="menu-items" id="main-dishes"></div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>ГАРНИРЫ</h3>
+                    <div class="menu-items" id="sides"></div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>СОУСЫ</h3>
+                    <div class="menu-items" id="sauces"></div>
+                </div>
+            </div>
+            
+            <div class="menu-section">
+                <h2>БАР</h2>
+                
+                <div class="menu-category">
+                    <h3>АЛКОГОЛЬНЫЕ НАПИТКИ</h3>
+                    <div class="menu-items" id="alcoholic"></div>
+                </div>
+                
+                <div class="menu-category">
+                    <h3>БЕЗАЛКОГОЛЬНЫЕ НАПИТКИ</h3>
+                    <div class="menu-items" id="non-alcoholic"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 БАР БОЛЬШАЯ ШИШКА | <a href="login.html" style="color: #666; text-decoration: none;">Админ</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/auth-nav.js"></script>
+</body>
+</html>

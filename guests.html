@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>База гостей - БАР БОЛЬШАЯ ШИШКА</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>АДМИН ПАНЕЛЬ</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html">НА САЙТ</a>
+                <a href="admin.html">УПРАВЛЕНИЕ МЕНЮ</a>
+                <a href="reservations.html">БРОНИ</a>
+                <a href="guests.html" class="active">БАЗА ГОСТЕЙ</a>
+                <a href="#" id="adminAuthLink">ADMIN</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>БАЗА ГОСТЕЙ</h1>
+        </div>
+    </section>
+
+    <section class="admin-panel">
+        <div class="container">
+            <div class="guests-list">
+                <div id="guestsList"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 БАР БОЛЬШАЯ ШИШКА | <a href="admin.html" style="color: #666; text-decoration: none;">Админ</a></p>
+        </div>
+    </footer>
+
+    <script src="js/guests.js"></script>
+    <script src="js/admin-nav.js"></script>
+</body>
+</html>

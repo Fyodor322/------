@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ панель - БАР БОЛЬШАЯ ШИШКА</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>АДМИН ПАНЕЛЬ</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html">НА САЙТ</a>
+                <a href="admin.html" class="active">УПРАВЛЕНИЕ МЕНЮ</a>
+                <a href="reservations.html">БРОНИ</a>
+                <a href="guests.html">БАЗА ГОСТЕЙ</a>
+                <a href="#" id="adminAuthLink">ADMIN</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>УПРАВЛЕНИЕ МЕНЮ</h1>
+        </div>
+    </section>
+
+    <section class="admin-panel">
+        <div class="container">
+            <div class="admin-actions">
+                <button class="btn" onclick="showAddForm()">ДОБАВИТЬ БЛЮДО</button>
+            </div>
+
+            <div id="addForm" class="dish-form" style="display: none;">
+                <h3>ДОБАВИТЬ НОВОЕ БЛЮДО</h3>
+                <form id="dishForm">
+                    <input type="text" id="dishName" placeholder="Название блюда" required>
+                    <textarea id="dishDescription" placeholder="Описание"></textarea>
+                    <input type="text" id="dishWeight" placeholder="Граммовка (например: 250г, 300мл)">
+                    <input type="number" id="dishPrice" placeholder="Цена" required>
+                    <select id="dishCategory" required>
+                        <option value="">Выберите категорию</option>
+                        <optgroup label="КУХНЯ">
+                            <option value="appetizers">Закуски</option>
+                            <option value="salads">Салаты</option>
+                            <option value="main-dishes">Основные блюда</option>
+                            <option value="sides">Гарниры</option>
+                            <option value="sauces">Соусы</option>
+                        </optgroup>
+                        <optgroup label="БАР">
+                            <option value="alcoholic">Алкогольные напитки</option>
+                            <option value="non-alcoholic">Безалкогольные напитки</option>
+                        </optgroup>
+                    </select>
+                    <input type="file" id="dishImage" accept="image/*">
+                    <label for="dishImage">Фото блюда</label>
+                    <div class="form-buttons">
+                        <button type="submit" class="btn">СОХРАНИТЬ</button>
+                        <button type="button" class="btn btn-outline" onclick="hideAddForm()">ОТМЕНА</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="dishes-list">
+                <h3>ТЕКУЩЕЕ МЕНЮ</h3>
+                <div id="dishesList"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 БАР БОЛЬШАЯ ШИШКА | <a href="login.html" style="color: #666; text-decoration: none;">Админ</a></p>
+        </div>
+    </footer>
+
+
+    <script src="js/admin.js"></script>
+    <script src="js/admin-nav.js"></script>
+</body>
+</html>

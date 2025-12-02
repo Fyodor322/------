@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест бронирования</title>
+</head>
+<body>
+    <h1>Тест бронирования</h1>
+    <button onclick="testReservation()">Тест API бронирования</button>
+    <div id="result"></div>
+
+    <script>
+        async function testReservation() {
+            const testData = {
+                userId: 1,
+                name: "Тест Пользователь",
+                phone: "+7 123 456 7890",
+                date: "2024-12-25",
+                time: "19:00",
+                guests: "2"
+            };
+
+            try {
+                const response = await fetch('/api/reservations', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(testData)
+                });
+
+                const result = await response.json();
+                document.getElementById('result').innerHTML = 
+                    `<h3>Результат:</h3><pre>${JSON.stringify(result, null, 2)}</pre>`;
+            } catch (error) {
+                document.getElementById('result').innerHTML = 
+                    `<h3>Ошибка:</h3><p>${error.message}</p>`;
+            }
+        }
+    </script>
+</body>
+</html>
